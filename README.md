@@ -201,9 +201,6 @@ I'm a Computer Science student at the **Universidad Nacional de Loja (UNL)**, pa
 
 <p align="center">
 
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DaviYelan&layout=compact&hide_border=true&langs_count=8&theme=tokyonight&title_color=58A6FF" alt="Most Used Languages"/>
-</p>
-
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=DaviYelan&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Contribution Streak"/>
 </p>
