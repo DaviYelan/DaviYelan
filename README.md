@@ -249,11 +249,6 @@ I'm a Computer Science student at the **Universidad Nacional de Loja (UNL)**, pa
   <i>"Technology is not just about writing code; it's about turning ideas into meaningful solutions."</i>
 </p>
 
-<!-- ═══════════════════ SNAKE ANIMATION (requires GitHub Action setup) ═══════════════════ -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/DaviYelan/DaviYelan/output/github-contribution-grid-snake.svg" alt="Snake animation" />
-</p>
-
 <!-- ═══════════════════ FOOTER WAVE ═══════════════════ -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,6,12,20&height=120&section=footer&animation=twinkling" width="100%" alt="Footer"/>
