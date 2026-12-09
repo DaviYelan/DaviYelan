@@ -20,9 +20,9 @@
 
 ## 👋 Sobre mí
 
-Soy **David** (también conocido como **Lucho**), estudiante de **Ingeniería en Computación** en la **Universidad Nacional de Loja** (Facultad de Energía, las Industrias y los Recursos Naturales No Renovables — FEIRNNR), Ecuador. 🇪🇨
+Soy **David** (también conocido como **Lucho**), estudiante de **Ingeniería en Computación** en la **Universidad Nacional de Loja** (Facultad de Energía, las Industrias y los Recursos Naturales No Renovables - FEIRNNR), Ecuador. 🇪🇨
 
-Trabajo en proyectos académicos aplicados que combinan teoría y práctica: autómatas y compiladores, sistemas distribuidos, calidad de software, IoT y seguridad de la información — casi siempre entregados como software completo, documentado en formato **IEEE** y acompañado de diagramas formales (UML, StarUML, Draw.io, JFLAP).
+Trabajo en proyectos académicos aplicados que combinan teoría y práctica: autómatas y compiladores, sistemas distribuidos, calidad de software, IoT y seguridad de la información - casi siempre entregados como software completo, documentado en formato **IEEE** y acompañado de diagramas formales (UML, StarUML, Draw.io, JFLAP).
 
 - 🔭 Actualmente trabajando en proyectos de **sistemas distribuidos**, **IoT agrícola** y **seguridad de la información**
 - 🌱 Profundizando en **teoría de autómatas**, **construcción de compiladores** y **arquitecturas de microservicios**
@@ -120,8 +120,6 @@ Trabajo en proyectos académicos aplicados que combinan teoría y práctica: aut
 <img src="https://media.tenor.com/kQht8xLH7uYAAAAC/silver-wolf-honkai-star-rail.gif" width="160"/>
 
 <br><br>
-
-![Profile Views](https://komarev.com/ghpvc/?username=TU_USUARIO&color=2c5364&style=flat-square&label=Visitas+al+perfil)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" width="100%"/>
 
