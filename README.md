@@ -212,12 +212,6 @@ I'm a Computer Science student at the **Universidad Nacional de Loja (UNL)**, pa
   <img src="https://github-profile-trophy.vercel.app/?username=DaviYelan&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub Trophies"/>
 </p>
 
-<!-- ═══════════════════ ACTIVITY GRAPH ═══════════════════ -->
-### 📈 Contribution Activity
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DaviYelan&theme=tokyo-night&bg_color=00000000&hide_border=true&line=58A6FF&point=58A6FF" alt="Activity Graph" width="100%"/>
-</p>
-
 ---
 
 <!-- ═══════════════════ QUOTE ═══════════════════ -->
