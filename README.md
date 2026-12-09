@@ -221,7 +221,7 @@ I'm a Computer Science student at the **Universidad Nacional de Loja (UNL)**, pa
 <!-- ═══════════════════ LET'S CONNECT ═══════════════════ -->
 ## 🤝 Let's Connect
 
-> I'm always interested in learning, collaborating and exploring new technological challenges — feel free to reach out!
+> I'm always interested in learning, collaborating and exploring new technological challenges - feel free to reach out!
 
 <p align="center">
   <a href="https://github.com/DaviYelan">
