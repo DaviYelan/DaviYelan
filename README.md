@@ -200,7 +200,7 @@ I'm a Computer Science student at the **Universidad Nacional de Loja (UNL)**, pa
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=DaviYelan&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=tokyonight&icon_color=58A6FF&title_color=58A6FF" alt="GitHub Statistics"/>
+
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DaviYelan&layout=compact&hide_border=true&langs_count=8&theme=tokyonight&title_color=58A6FF" alt="Most Used Languages"/>
 </p>
 
